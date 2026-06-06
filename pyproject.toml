@@ -1,0 +1,16 @@
+[project]
+name = "genesys-contact-center-escalation-ledger"
+version = "0.1.0"
+description = "Genesys contact-center escalation ledger for queue pressure, transfer loops, IVR containment drift, sentiment risk, and supervisor intervention timing."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "AGPL-3.0-only"
+authors = [{ name = "Kinetic Gain" }]
+keywords = ["genesys", "contact-center", "cx", "escalation", "queue-risk", "executive-intelligence"]
+
+[project.scripts]
+genesys-contact-center-escalation-ledger = "genesys_contact_center_escalation_ledger.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["genesys_contact_center_escalation_ledger*"]
+

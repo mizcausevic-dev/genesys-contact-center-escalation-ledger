@@ -1,0 +1,46 @@
+{
+  "as_of": "2026-06-06T15:30:00Z",
+  "estate": "Genesys contact-center escalation, IVR containment, transfer-loop, sentiment, and supervisor intervention lanes",
+  "lanes": [
+    {
+      "lane_id": "billing-save-desk",
+      "queue": "Billing save desk",
+      "interactions": 18400,
+      "queue_wait_p95_seconds": 640,
+      "transfer_loop_rate": 18,
+      "negative_sentiment_percent": 31,
+      "ivr_containment_drop": 14,
+      "supervisor_delay_minutes": 22,
+      "sla_breach_percent": 24,
+      "owner": "CX operations",
+      "next_action": "Rebuild billing save-desk routing and attach supervisor intervention windows before the next retention campaign."
+    },
+    {
+      "lane_id": "claims-status-ivr",
+      "queue": "Claims status IVR",
+      "interactions": 26100,
+      "queue_wait_p95_seconds": 380,
+      "transfer_loop_rate": 9,
+      "negative_sentiment_percent": 22,
+      "ivr_containment_drop": 19,
+      "supervisor_delay_minutes": 9,
+      "sla_breach_percent": 14,
+      "owner": "Digital service",
+      "next_action": "Repair IVR containment copy and expose transfer reasons before peak claims volume."
+    },
+    {
+      "lane_id": "vip-support-queue",
+      "queue": "VIP support queue",
+      "interactions": 4200,
+      "queue_wait_p95_seconds": 95,
+      "transfer_loop_rate": 3,
+      "negative_sentiment_percent": 8,
+      "ivr_containment_drop": 2,
+      "supervisor_delay_minutes": 4,
+      "sla_breach_percent": 3,
+      "owner": "Premium support",
+      "next_action": "Keep VIP support controls attached to the weekly CX quality review."
+    }
+  ]
+}
+
